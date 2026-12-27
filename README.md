@@ -6,7 +6,7 @@
 
 [Releases](https://github.com/aviaman121/aman-mcp/releases) · [Report a problem](https://github.com/aviaman121/aman-mcp/issues) · [Security](SECURITY.md) · [License](LICENSE)
 
-> **Release status:** Public documentation is live. Installable packages have not yet been published; download instructions below apply once release assets are available.
+> **Release status:** [Public documentation pre-release](https://github.com/aviaman121/aman-mcp/releases/tag/v0.3.0-docs-preview.1) is live. It contains documentation and branding only. Installable backend and VS Code packages have not yet been published; the installation instructions below apply once those release assets are available.
 
 A local-first Model Context Protocol (MCP) gateway for Windows. Connect approved workspaces and reusable AI skills to your AI coding assistants without cloning the development repository. Manage connections from the desktop application or the dedicated VS Code sidebar.
 
