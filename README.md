@@ -1,8 +1,10 @@
 # Aman MCP
 
+<img src="assets/aman-mcp-icon.svg" alt="Aman MCP icon" width="88" height="88" />
+
 **One Bridge. Multiple AI Assistants.**
 
-[Releases](https://github.com/aviaman121/aman-mcp/releases) · [Report a problem](https://github.com/aviaman121/aman-mcp/issues) · [Security](SECURITY.md)
+[Releases](https://github.com/aviaman121/aman-mcp/releases) · [Report a problem](https://github.com/aviaman121/aman-mcp/issues) · [Security](SECURITY.md) · [License](LICENSE)
 
 > **Release status:** Public documentation is live. Installable packages have not yet been published; download instructions below apply once release assets are available.
 
@@ -72,7 +74,7 @@ Never share bearer tokens, tunnel credentials or unredacted diagnostic logs.
 
 ## Support
 
-Report reproducible issues through GitHub Issues. Include the version, Windows version, client and redacted error message. If Aman MCP is useful to you, consider starring the repository.
+Report reproducible issues through GitHub Issues. Include the version, Windows version, client and redacted error message. 
 
 ## Distribution
 
